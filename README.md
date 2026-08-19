@@ -1,6 +1,6 @@
 # Hi, I'm Terell 👋
 
-<img align="right" width="200" height="200" alt="profile-pic" src="https://github.com/user-attachments/assets/0ab4141e-7f41-46f7-bb11-6e2af0065820" />
+<img align="right" width="150" height="150" alt="profile-pic" src="https://github.com/user-attachments/assets/0ab4141e-7f41-46f7-bb11-6e2af0065820" />
 
 Software Engineer | High-Performance Computing, Product Engineering
 - 🔭 I'm currently optimization-focused, rebuilding memory-efficient data infrastructures.
