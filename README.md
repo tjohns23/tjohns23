@@ -20,7 +20,7 @@ Software Engineer | High-Performance Computing, Product Engineering
 
 ---
 
-### 🚀 Highlighted Infrastructure Projects
+### 🚀 Highlighted Projects
 
 #### 📈 [Order Book Matching Engine](https://github.com/tjohns23/matching-engine)
 A single-threaded matching engine built from scratch to benchmark execution throughput.
