@@ -15,7 +15,7 @@ Software Engineer | High-Performance Computing, Product Engineering
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | `C/C++` • `Rust (Async/Tokio)` • `Python` • `TypeScript` • `JavaScript` |
+| **Languages** | `C/C++` • `Rust ` • `Python` • `TypeScript` • `JavaScript` |
 | **Frameworks/Web**| `Next.js` • `Node.js` • `React` • `Svelte` • `TailwindCSS` • `Supabase` |
 
 ---
